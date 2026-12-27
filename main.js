@@ -19,7 +19,17 @@ const rotationValue = document.getElementById("rotation-value");
 
 const autoRotate = document.getElementById("auto-rotate");
 const resetButton = document.getElementById("reset-button");
+const transformToggle =
+    document.getElementById("transform-toggle");
 
+transformToggle.addEventListener("click", () => {
+
+    panel.hidden = !panel.hidden;
+
+    transformToggle.textContent = panel.hidden
+        ? "⚙ Transform"
+        : "✕ Close";
+});
 // MindAR setup
 
 const mindarThree = new MindARThree({
@@ -212,7 +222,8 @@ startButton.addEventListener("click", async () => {
 
         startButton.style.display = "none";
 
-        panel.hidden = false;
+       panel.hidden = true;
+       transformToggle.hidden = false;
 
         status.textContent = "Scan the marker";
 

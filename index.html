@@ -6,7 +6,7 @@
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
     <title>AR Gallery</title>
-    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./style.css?v=3">
 
     <script type="importmap">
     {
@@ -26,7 +26,9 @@
         <p id="status">Press Start to activate camera</p>
         <button id="start-button">Start AR</button>
     </div>
-
+<button id="transform-toggle" hidden>
+    ⚙ Transform
+</button>
 <div id="transform-panel" hidden>
     <div class="panel-header">
         <h2>Transform</h2>
@@ -65,6 +67,6 @@
     </label>
 </div>
 
-    <script type="module" src="./main.js"></script>
+    <script type="module" src="./main.js?v=3"></script>
 </body>
 </html>

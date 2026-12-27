@@ -110,3 +110,33 @@ button {
     height: 20px;
     accent-color: #3b82f6;
 }
+#transform-toggle {
+    position: fixed;
+    bottom: 20px;
+    bottom: max(20px, env(safe-area-inset-bottom));
+    left: 50%;
+    transform: translateX(-50%);
+
+    padding: 12px 24px;
+    border-radius: 14px;
+
+    background: rgba(15, 23, 42, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    z-index: 30;
+}
+
+#transform-panel {
+    bottom: 80px;
+    bottom: calc(80px + env(safe-area-inset-bottom));
+
+    max-height: 65dvh;
+    overflow-y: auto;
+}
+
+[hidden] {
+    display: none !important;
+}
