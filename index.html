@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>AR Gallery</title>
+    <link rel="stylesheet" href="./style.css">
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/",
+            "mindar-image-three": "https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/mindar-image-three.prod.js"
+        }
+    }
+    </script>
+</head>
+<body>
+    <div id="ar-container"></div>
+
+    <div id="interface">
+        <h1>AR Gallery</h1>
+        <p id="status">Press Start to activate camera</p>
+        <button id="start-button">Start AR</button>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+</body>
+</html>
