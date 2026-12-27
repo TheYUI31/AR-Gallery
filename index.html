@@ -26,9 +26,20 @@
         <p id="status">Press Start to activate camera</p>
         <button id="start-button">Start AR</button>
     </div>
-<button id="transform-toggle" hidden>
-    ⚙ Transform
-</button>
+<div id="bottom-menu" hidden>
+    <button id="catalog-toggle">Catalog</button>
+    <button id="transform-toggle">Transform</button>
+    <button id="remove-button">Remove</button>
+</div>
+
+<div id="catalog-panel" hidden>
+    <div class="panel-header">
+        <h2>Model Catalog</h2>
+        <button id="catalog-close">✕</button>
+    </div>
+
+    <div id="model-list"></div>
+</div>
 <div id="transform-panel" hidden>
     <div class="panel-header">
         <h2>Transform</h2>
